@@ -1,0 +1,8 @@
+<svg width="460" height="125" viewBox="0 0 460 125" fill="none" xmlns="http://w3.org">
+  <rect width="460" height="125" rx="6" fill="#0D1117" stroke="#00FF41" stroke-width="1.2"/>
+  <text x="20" y="30" fill="#00FF41" font-family="monospace" font-size="16" font-weight="bold">Obi1Web3 / sol-longtail-radar</text>
+  <text x="20" y="54" fill="#8B949E" font-family="monospace" font-size="12">On-Chain SPL Risk &amp; Long-Tail Token Discovery Engine</text>
+  <line x1="20" y1="68" x2="440" y2="68" stroke="#21262D" stroke-width="1"/>
+  <text x="20" y="92" fill="#E6EDF3" font-family="monospace" font-size="12">● Python 100%   ★ Stars: 0   ⑂ Forks: 0   ⚡ Deps: 0</text>
+  <text x="20" y="112" fill="#14F195" font-family="monospace" font-size="11">TARGET: Solana Mainnet RPC  |  MCAP: $500K - $150M</text>
+</svg>
