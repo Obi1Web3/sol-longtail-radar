@@ -55,3 +55,7 @@ python src/scanner.py --max-mcap 150000000 --min-vol 250000 --top 12
   <sub><b>Obiwan Obibo</b> · <a href="https://github.com">@Obi1Web3</a> · <a href="https://github.io">Portfolio</a></sub>
 </div>
 
+
+## Demo Video
+- **Live Walkthrough:** https://youtu.be/6YOZ8Es8xbQ
+
