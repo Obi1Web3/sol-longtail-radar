@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 [![Typing SVG](https://demolab.com)](https://github.com)
 
