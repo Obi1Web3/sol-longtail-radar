@@ -6,9 +6,9 @@
   </picture>
 
   <p>
-    <img src="https://shields.io" alt="Python" />
-    <img src="https://shields.io" alt="Zero Dependencies" />
-    <img src="https://shields.io" alt="Solana" />
+    <img src="https://img.shields.io/badge/Python-3.x_StdLib-00FF41?style=for-the-badge&logo=python&logoColor=white&labelColor=0D1117" alt="Python" />
+    <img src="https://img.shields.io/badge/Dependencies-Zero-00FF41?style=for-the-badge&labelColor=0D1117" alt="Zero Dependencies" />
+    <img src="https://img.shields.io/badge/Network-Solana_Mainnet-00FF41?style=for-the-badge&logo=solana&logoColor=white&labelColor=0D1117" alt="Solana" />
   </p>
 
   <img src=".github/assets/repo-stats.svg" alt="Repo Stats Card" />
@@ -54,3 +54,4 @@ python src/scanner.py --max-mcap 150000000 --min-vol 250000 --top 12
 <div align="center">
   <sub><b>Obiwan Obibo</b> · <a href="https://github.com">@Obi1Web3</a> · <a href="https://github.io">Portfolio</a></sub>
 </div>
+
